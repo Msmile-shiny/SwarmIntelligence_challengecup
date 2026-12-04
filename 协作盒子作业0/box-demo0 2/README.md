@@ -1,6 +1,6 @@
 # 协作盒子 作业 0：第一版 demo
 
-任务说明见 **任务书.pdf**。
+任务说明见 **Tasks.pdf**。第三组运行与验收说明见 [g3/README.md](g3/README.md)。
 
 ```bash
 uv sync --locked                 # 有网时装好依赖

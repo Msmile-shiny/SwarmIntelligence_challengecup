@@ -53,7 +53,9 @@ def g2_run_demo(config: dict) -> dict:
 
 def g3_list_skills(skills_dirs: list[Path]) -> list[dict]:
     """扫描这些目录里的 skill 包，返回说明书列表（每项符合 schemas/skill.schema.json）。"""
-    raise NotImplementedError
+    from g3.loader import list_skills
+
+    return list_skills(skills_dirs)
 
 
 def g3_call_skill(skills_dirs: list[Path], world: World, robot_id: str, name: str, args: dict,
@@ -62,12 +64,16 @@ def g3_call_skill(skills_dirs: list[Path], world: World, robot_id: str, name: st
 
     inject 不为空时，不执行、直接返回这个失败码（用来做故障注入）；超过 timeout_s 秒没返回算 E_TIMEOUT。
     """
-    raise NotImplementedError
+    from g3.executor import call_skill
+
+    return call_skill(skills_dirs, world, robot_id, name, args, timeout_s, inject)
 
 
 def g3_validate_plan(plan: dict, skills: list[dict], scene: dict, robot_id: str) -> list[str]:
     """执行前检查决策模块的输出，返回问题列表（空列表 = 可以执行）。"""
-    raise NotImplementedError
+    from g3.validator import validate_plan
+
+    return validate_plan(plan, skills, scene, robot_id)
 
 
 def g3_make_box(robot_id: str, world: World, planner: Planner, transport: Transport, bidder: Bidder,
@@ -82,4 +88,7 @@ def g3_make_box(robot_id: str, world: World, planner: Planner, transport: Transp
       每隔 heartbeat_s 秒群发一次 HEARTBEAT。
     time_scale > 0 时，每个 skill 执行后真实等待 模拟耗时 × time_scale 秒。
     """
-    raise NotImplementedError
+    from g3.box import Box
+
+    return Box(robot_id, world, planner, transport, bidder, skills_dirs, peers,
+               heartbeat_s, bid_timeout_s, time_scale)
