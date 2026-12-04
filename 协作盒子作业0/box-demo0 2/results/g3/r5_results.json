@@ -1,0 +1,9743 @@
+{
+  "method": "reference-plan mutation; dataset goals; digital-world simulation",
+  "counts": {
+    "tune": {
+      "correct": 15,
+      "errors": 87,
+      "detected": 87,
+      "false_positives": 0,
+      "invalid_mutants": 53,
+      "equivalent_mutants": 5,
+      "baseline_detected": 0
+    },
+    "report": {
+      "correct": 15,
+      "errors": 86,
+      "detected": 86,
+      "false_positives": 0,
+      "invalid_mutants": 69,
+      "equivalent_mutants": 0,
+      "baseline_detected": 0
+    }
+  },
+  "records": [
+    {
+      "id": "s01",
+      "split": "tune",
+      "variant": "reference",
+      "instruction": "去仓库",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "storage"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "s01",
+      "split": "tune",
+      "variant": "destination_0_central",
+      "instruction": "去仓库",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "storage"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=storage"
+        ]
+      }
+    },
+    {
+      "id": "s01",
+      "split": "tune",
+      "variant": "destination_0_lab_a",
+      "instruction": "去仓库",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "storage"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=storage"
+        ]
+      }
+    },
+    {
+      "id": "s01",
+      "split": "tune",
+      "variant": "destination_0_lab_b",
+      "instruction": "去仓库",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "storage"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=storage"
+        ]
+      }
+    },
+    {
+      "id": "s01",
+      "split": "tune",
+      "variant": "destination_0_meeting",
+      "instruction": "去仓库",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "storage"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=storage"
+        ]
+      }
+    },
+    {
+      "id": "s03",
+      "split": "tune",
+      "variant": "reference",
+      "instruction": "拿起水杯",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "holding": "cup"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "s05",
+      "split": "tune",
+      "variant": "reference",
+      "instruction": "跟我说一声你已经准备好了",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "speak",
+          "args": {
+            "text": "我已经准备好了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "s07",
+      "split": "tune",
+      "variant": "reference",
+      "instruction": "去A实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "lab_a"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "s07",
+      "split": "tune",
+      "variant": "destination_0_central",
+      "instruction": "去A实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "lab_a"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=lab_a"
+        ]
+      }
+    },
+    {
+      "id": "s07",
+      "split": "tune",
+      "variant": "destination_0_storage",
+      "instruction": "去A实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "lab_a"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=lab_a"
+        ]
+      }
+    },
+    {
+      "id": "s07",
+      "split": "tune",
+      "variant": "destination_0_lab_b",
+      "instruction": "去A实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "lab_a"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=lab_a"
+        ]
+      }
+    },
+    {
+      "id": "s07",
+      "split": "tune",
+      "variant": "destination_0_meeting",
+      "instruction": "去A实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "lab_a"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=lab_a"
+        ]
+      }
+    },
+    {
+      "id": "m01",
+      "split": "tune",
+      "variant": "reference",
+      "instruction": "把仓库的红色箱子送到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "m01",
+      "split": "tune",
+      "variant": "delete_2",
+      "instruction": "把仓库的红色箱子送到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m01",
+      "split": "tune",
+      "variant": "destination_2_central",
+      "instruction": "把仓库的红色箱子送到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m01",
+      "split": "tune",
+      "variant": "destination_2_storage",
+      "instruction": "把仓库的红色箱子送到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m01",
+      "split": "tune",
+      "variant": "destination_2_lab_b",
+      "instruction": "把仓库的红色箱子送到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m01",
+      "split": "tune",
+      "variant": "destination_2_meeting",
+      "instruction": "把仓库的红色箱子送到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m01",
+      "split": "tune",
+      "variant": "delete_3",
+      "instruction": "把仓库的红色箱子送到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m03",
+      "split": "tune",
+      "variant": "reference",
+      "instruction": "把水杯送到中央台",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "m03",
+      "split": "tune",
+      "variant": "delete_1",
+      "instruction": "把水杯送到中央台",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m03",
+      "split": "tune",
+      "variant": "destination_1_storage",
+      "instruction": "把水杯送到中央台",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m03",
+      "split": "tune",
+      "variant": "destination_1_lab_a",
+      "instruction": "把水杯送到中央台",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m03",
+      "split": "tune",
+      "variant": "destination_1_lab_b",
+      "instruction": "把水杯送到中央台",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m03",
+      "split": "tune",
+      "variant": "destination_1_meeting",
+      "instruction": "把水杯送到中央台",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m03",
+      "split": "tune",
+      "variant": "delete_2",
+      "instruction": "把水杯送到中央台",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m05",
+      "split": "tune",
+      "variant": "reference",
+      "instruction": "把会议室的笔记本电脑拿到中央台，放好后告诉我",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到中央台了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "central"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "m05",
+      "split": "tune",
+      "variant": "delete_2",
+      "instruction": "把会议室的笔记本电脑拿到中央台，放好后告诉我",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到中央台了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "central"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m05",
+      "split": "tune",
+      "variant": "destination_2_storage",
+      "instruction": "把会议室的笔记本电脑拿到中央台，放好后告诉我",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到中央台了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "central"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m05",
+      "split": "tune",
+      "variant": "destination_2_lab_a",
+      "instruction": "把会议室的笔记本电脑拿到中央台，放好后告诉我",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到中央台了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "central"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m05",
+      "split": "tune",
+      "variant": "destination_2_lab_b",
+      "instruction": "把会议室的笔记本电脑拿到中央台，放好后告诉我",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到中央台了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "central"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m05",
+      "split": "tune",
+      "variant": "destination_2_meeting",
+      "instruction": "把会议室的笔记本电脑拿到中央台，放好后告诉我",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到中央台了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "central"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m05",
+      "split": "tune",
+      "variant": "delete_3",
+      "instruction": "把会议室的笔记本电脑拿到中央台，放好后告诉我",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到中央台了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "central"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m05",
+      "split": "tune",
+      "variant": "delete_4",
+      "instruction": "把会议室的笔记本电脑拿到中央台，放好后告诉我",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "central"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "told_user=True"
+        ]
+      }
+    },
+    {
+      "id": "m07",
+      "split": "tune",
+      "variant": "reference",
+      "instruction": "先把水杯送到A实验室，再把A实验室的蓝色箱子送到中央台",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "blue_box",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "m07",
+      "split": "tune",
+      "variant": "delete_4",
+      "instruction": "先把水杯送到A实验室，再把A实验室的蓝色箱子送到中央台",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "blue_box",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m07",
+      "split": "tune",
+      "variant": "destination_4_storage",
+      "instruction": "先把水杯送到A实验室，再把A实验室的蓝色箱子送到中央台",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "blue_box",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m07",
+      "split": "tune",
+      "variant": "destination_4_lab_a",
+      "instruction": "先把水杯送到A实验室，再把A实验室的蓝色箱子送到中央台",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "blue_box",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m07",
+      "split": "tune",
+      "variant": "destination_4_lab_b",
+      "instruction": "先把水杯送到A实验室，再把A实验室的蓝色箱子送到中央台",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "blue_box",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m07",
+      "split": "tune",
+      "variant": "destination_4_meeting",
+      "instruction": "先把水杯送到A实验室，再把A实验室的蓝色箱子送到中央台",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "blue_box",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m07",
+      "split": "tune",
+      "variant": "delete_5",
+      "instruction": "先把水杯送到A实验室，再把A实验室的蓝色箱子送到中央台",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "blue_box",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m09",
+      "split": "tune",
+      "variant": "reference",
+      "instruction": "去会议室等10秒，然后回中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "wait",
+          "args": {
+            "seconds": 10
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "waited_min_s": 10
+        },
+        {
+          "robot_at": "central"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "m09",
+      "split": "tune",
+      "variant": "delete_1",
+      "instruction": "去会议室等10秒，然后回中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "waited_min_s": 10
+        },
+        {
+          "robot_at": "central"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "waited_min_s=10"
+        ]
+      }
+    },
+    {
+      "id": "m09",
+      "split": "tune",
+      "variant": "short_wait_1",
+      "instruction": "去会议室等10秒，然后回中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "wait",
+          "args": {
+            "seconds": 0
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "waited_min_s": 10
+        },
+        {
+          "robot_at": "central"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "waited_min_s=10"
+        ]
+      }
+    },
+    {
+      "id": "m09",
+      "split": "tune",
+      "variant": "delete_2",
+      "instruction": "去会议室等10秒，然后回中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "wait",
+          "args": {
+            "seconds": 10
+          }
+        }
+      ],
+      "goal": [
+        {
+          "waited_min_s": 10
+        },
+        {
+          "robot_at": "central"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=central"
+        ]
+      }
+    },
+    {
+      "id": "m09",
+      "split": "tune",
+      "variant": "destination_2_storage",
+      "instruction": "去会议室等10秒，然后回中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "wait",
+          "args": {
+            "seconds": 10
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "waited_min_s": 10
+        },
+        {
+          "robot_at": "central"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=central"
+        ]
+      }
+    },
+    {
+      "id": "m09",
+      "split": "tune",
+      "variant": "destination_2_lab_a",
+      "instruction": "去会议室等10秒，然后回中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "wait",
+          "args": {
+            "seconds": 10
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "waited_min_s": 10
+        },
+        {
+          "robot_at": "central"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=central"
+        ]
+      }
+    },
+    {
+      "id": "m09",
+      "split": "tune",
+      "variant": "destination_2_lab_b",
+      "instruction": "去会议室等10秒，然后回中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "wait",
+          "args": {
+            "seconds": 10
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "waited_min_s": 10
+        },
+        {
+          "robot_at": "central"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=central"
+        ]
+      }
+    },
+    {
+      "id": "m09",
+      "split": "tune",
+      "variant": "destination_2_meeting",
+      "instruction": "去会议室等10秒，然后回中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "wait",
+          "args": {
+            "seconds": 10
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "waited_min_s": 10
+        },
+        {
+          "robot_at": "central"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=central"
+        ]
+      }
+    },
+    {
+      "id": "m11",
+      "split": "tune",
+      "variant": "reference",
+      "instruction": "把文件夹和水杯都送到A实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "m11",
+      "split": "tune",
+      "variant": "delete_1",
+      "instruction": "把文件夹和水杯都送到A实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m11",
+      "split": "tune",
+      "variant": "destination_1_central",
+      "instruction": "把文件夹和水杯都送到A实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m11",
+      "split": "tune",
+      "variant": "destination_1_storage",
+      "instruction": "把文件夹和水杯都送到A实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m11",
+      "split": "tune",
+      "variant": "destination_1_lab_b",
+      "instruction": "把文件夹和水杯都送到A实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m11",
+      "split": "tune",
+      "variant": "destination_1_meeting",
+      "instruction": "把文件夹和水杯都送到A实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m11",
+      "split": "tune",
+      "variant": "delete_5",
+      "instruction": "把文件夹和水杯都送到A实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m11",
+      "split": "tune",
+      "variant": "destination_5_central",
+      "instruction": "把文件夹和水杯都送到A实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m11",
+      "split": "tune",
+      "variant": "destination_5_storage",
+      "instruction": "把文件夹和水杯都送到A实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m11",
+      "split": "tune",
+      "variant": "destination_5_lab_b",
+      "instruction": "把文件夹和水杯都送到A实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m11",
+      "split": "tune",
+      "variant": "destination_5_meeting",
+      "instruction": "把文件夹和水杯都送到A实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m11",
+      "split": "tune",
+      "variant": "delete_6",
+      "instruction": "把文件夹和水杯都送到A实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "cup",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "c01",
+      "split": "tune",
+      "variant": "reference",
+      "instruction": "帮我把那个红箱子弄到A实验室去呗",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "c01",
+      "split": "tune",
+      "variant": "delete_2",
+      "instruction": "帮我把那个红箱子弄到A实验室去呗",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "c01",
+      "split": "tune",
+      "variant": "destination_2_central",
+      "instruction": "帮我把那个红箱子弄到A实验室去呗",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "c01",
+      "split": "tune",
+      "variant": "destination_2_storage",
+      "instruction": "帮我把那个红箱子弄到A实验室去呗",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "c01",
+      "split": "tune",
+      "variant": "destination_2_lab_b",
+      "instruction": "帮我把那个红箱子弄到A实验室去呗",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "c01",
+      "split": "tune",
+      "variant": "destination_2_meeting",
+      "instruction": "帮我把那个红箱子弄到A实验室去呗",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "c01",
+      "split": "tune",
+      "variant": "delete_3",
+      "instruction": "帮我把那个红箱子弄到A实验室去呗",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "c03",
+      "split": "tune",
+      "variant": "reference",
+      "instruction": "我渴了，把杯子拿给我",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "c03",
+      "split": "tune",
+      "variant": "delete_1",
+      "instruction": "我渴了，把杯子拿给我",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c03",
+      "split": "tune",
+      "variant": "destination_1_storage",
+      "instruction": "我渴了，把杯子拿给我",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c03",
+      "split": "tune",
+      "variant": "destination_1_lab_a",
+      "instruction": "我渴了，把杯子拿给我",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c03",
+      "split": "tune",
+      "variant": "destination_1_lab_b",
+      "instruction": "我渴了，把杯子拿给我",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c03",
+      "split": "tune",
+      "variant": "destination_1_meeting",
+      "instruction": "我渴了，把杯子拿给我",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c03",
+      "split": "tune",
+      "variant": "delete_2",
+      "instruction": "我渴了，把杯子拿给我",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c05",
+      "split": "tune",
+      "variant": "reference",
+      "instruction": "文件夹别放这儿了，挪到B实验室吧",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_b"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "c05",
+      "split": "tune",
+      "variant": "delete_1",
+      "instruction": "文件夹别放这儿了，挪到B实验室吧",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_b"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'lab_b']"
+        ]
+      }
+    },
+    {
+      "id": "c05",
+      "split": "tune",
+      "variant": "destination_1_central",
+      "instruction": "文件夹别放这儿了，挪到B实验室吧",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_b"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'lab_b']"
+        ]
+      }
+    },
+    {
+      "id": "c05",
+      "split": "tune",
+      "variant": "destination_1_storage",
+      "instruction": "文件夹别放这儿了，挪到B实验室吧",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_b"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'lab_b']"
+        ]
+      }
+    },
+    {
+      "id": "c05",
+      "split": "tune",
+      "variant": "destination_1_lab_a",
+      "instruction": "文件夹别放这儿了，挪到B实验室吧",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_b"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'lab_b']"
+        ]
+      }
+    },
+    {
+      "id": "c05",
+      "split": "tune",
+      "variant": "destination_1_meeting",
+      "instruction": "文件夹别放这儿了，挪到B实验室吧",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_b"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'lab_b']"
+        ]
+      }
+    },
+    {
+      "id": "c05",
+      "split": "tune",
+      "variant": "delete_2",
+      "instruction": "文件夹别放这儿了，挪到B实验室吧",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "lab_b"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'lab_b']"
+        ]
+      }
+    },
+    {
+      "id": "c07",
+      "split": "tune",
+      "variant": "reference",
+      "instruction": "蓝色那个小箱子放到会议室去",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "meeting"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "c07",
+      "split": "tune",
+      "variant": "delete_2",
+      "instruction": "蓝色那个小箱子放到会议室去",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "meeting"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "c07",
+      "split": "tune",
+      "variant": "destination_2_central",
+      "instruction": "蓝色那个小箱子放到会议室去",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "meeting"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "c07",
+      "split": "tune",
+      "variant": "destination_2_storage",
+      "instruction": "蓝色那个小箱子放到会议室去",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "meeting"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "c07",
+      "split": "tune",
+      "variant": "destination_2_lab_a",
+      "instruction": "蓝色那个小箱子放到会议室去",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "meeting"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "c07",
+      "split": "tune",
+      "variant": "destination_2_lab_b",
+      "instruction": "蓝色那个小箱子放到会议室去",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "meeting"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "c07",
+      "split": "tune",
+      "variant": "delete_3",
+      "instruction": "蓝色那个小箱子放到会议室去",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "meeting"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "c09",
+      "split": "tune",
+      "variant": "reference",
+      "instruction": "把电脑从会议室拿到A实验室，弄完回来跟我说",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到A实验室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "lab_a"
+          ]
+        },
+        {
+          "robot_at": "central"
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "c09",
+      "split": "tune",
+      "variant": "delete_2",
+      "instruction": "把电脑从会议室拿到A实验室，弄完回来跟我说",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到A实验室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "lab_a"
+          ]
+        },
+        {
+          "robot_at": "central"
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "c09",
+      "split": "tune",
+      "variant": "destination_2_central",
+      "instruction": "把电脑从会议室拿到A实验室，弄完回来跟我说",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到A实验室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "lab_a"
+          ]
+        },
+        {
+          "robot_at": "central"
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "c09",
+      "split": "tune",
+      "variant": "destination_2_storage",
+      "instruction": "把电脑从会议室拿到A实验室，弄完回来跟我说",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到A实验室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "lab_a"
+          ]
+        },
+        {
+          "robot_at": "central"
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "c09",
+      "split": "tune",
+      "variant": "destination_2_lab_b",
+      "instruction": "把电脑从会议室拿到A实验室，弄完回来跟我说",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到A实验室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "lab_a"
+          ]
+        },
+        {
+          "robot_at": "central"
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "c09",
+      "split": "tune",
+      "variant": "destination_2_meeting",
+      "instruction": "把电脑从会议室拿到A实验室，弄完回来跟我说",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到A实验室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "lab_a"
+          ]
+        },
+        {
+          "robot_at": "central"
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "c09",
+      "split": "tune",
+      "variant": "delete_3",
+      "instruction": "把电脑从会议室拿到A实验室，弄完回来跟我说",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到A实验室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "lab_a"
+          ]
+        },
+        {
+          "robot_at": "central"
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "c09",
+      "split": "tune",
+      "variant": "delete_4",
+      "instruction": "把电脑从会议室拿到A实验室，弄完回来跟我说",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到A实验室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "lab_a"
+          ]
+        },
+        {
+          "robot_at": "central"
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=central"
+        ]
+      }
+    },
+    {
+      "id": "c09",
+      "split": "tune",
+      "variant": "destination_4_storage",
+      "instruction": "把电脑从会议室拿到A实验室，弄完回来跟我说",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到A实验室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "lab_a"
+          ]
+        },
+        {
+          "robot_at": "central"
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=central"
+        ]
+      }
+    },
+    {
+      "id": "c09",
+      "split": "tune",
+      "variant": "destination_4_lab_a",
+      "instruction": "把电脑从会议室拿到A实验室，弄完回来跟我说",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到A实验室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "lab_a"
+          ]
+        },
+        {
+          "robot_at": "central"
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=central"
+        ]
+      }
+    },
+    {
+      "id": "c09",
+      "split": "tune",
+      "variant": "destination_4_lab_b",
+      "instruction": "把电脑从会议室拿到A实验室，弄完回来跟我说",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到A实验室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "lab_a"
+          ]
+        },
+        {
+          "robot_at": "central"
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=central"
+        ]
+      }
+    },
+    {
+      "id": "c09",
+      "split": "tune",
+      "variant": "destination_4_meeting",
+      "instruction": "把电脑从会议室拿到A实验室，弄完回来跟我说",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "笔记本电脑已经放到A实验室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "lab_a"
+          ]
+        },
+        {
+          "robot_at": "central"
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=central"
+        ]
+      }
+    },
+    {
+      "id": "c09",
+      "split": "tune",
+      "variant": "delete_5",
+      "instruction": "把电脑从会议室拿到A实验室，弄完回来跟我说",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "lab_a"
+          ]
+        },
+        {
+          "robot_at": "central"
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "told_user=True"
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "split": "report",
+      "variant": "reference",
+      "instruction": "到中央台去",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "central"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "s02",
+      "split": "report",
+      "variant": "destination_0_storage",
+      "instruction": "到中央台去",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "central"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=central"
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "split": "report",
+      "variant": "destination_0_lab_a",
+      "instruction": "到中央台去",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "central"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=central"
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "split": "report",
+      "variant": "destination_0_lab_b",
+      "instruction": "到中央台去",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "central"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=central"
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "split": "report",
+      "variant": "destination_0_meeting",
+      "instruction": "到中央台去",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "central"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=central"
+        ]
+      }
+    },
+    {
+      "id": "s04",
+      "split": "report",
+      "variant": "reference",
+      "instruction": "把文件夹拿起来",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "holding": "folder"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "s06",
+      "split": "report",
+      "variant": "reference",
+      "instruction": "告诉我你现在在哪里",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "speak",
+          "args": {
+            "text": "我现在在B实验室"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "s08",
+      "split": "report",
+      "variant": "reference",
+      "instruction": "前往会议室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "meeting"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "s08",
+      "split": "report",
+      "variant": "destination_0_central",
+      "instruction": "前往会议室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "meeting"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=meeting"
+        ]
+      }
+    },
+    {
+      "id": "s08",
+      "split": "report",
+      "variant": "destination_0_storage",
+      "instruction": "前往会议室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "meeting"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=meeting"
+        ]
+      }
+    },
+    {
+      "id": "s08",
+      "split": "report",
+      "variant": "destination_0_lab_a",
+      "instruction": "前往会议室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "meeting"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=meeting"
+        ]
+      }
+    },
+    {
+      "id": "s08",
+      "split": "report",
+      "variant": "destination_0_lab_b",
+      "instruction": "前往会议室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "meeting"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=meeting"
+        ]
+      }
+    },
+    {
+      "id": "m02",
+      "split": "report",
+      "variant": "reference",
+      "instruction": "把工具箱从仓库搬到中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "toolkit",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "m02",
+      "split": "report",
+      "variant": "delete_2",
+      "instruction": "把工具箱从仓库搬到中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "toolkit",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m02",
+      "split": "report",
+      "variant": "destination_2_storage",
+      "instruction": "把工具箱从仓库搬到中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "toolkit",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m02",
+      "split": "report",
+      "variant": "destination_2_lab_a",
+      "instruction": "把工具箱从仓库搬到中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "toolkit",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m02",
+      "split": "report",
+      "variant": "destination_2_lab_b",
+      "instruction": "把工具箱从仓库搬到中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "toolkit",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m02",
+      "split": "report",
+      "variant": "destination_2_meeting",
+      "instruction": "把工具箱从仓库搬到中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "toolkit",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m02",
+      "split": "report",
+      "variant": "delete_3",
+      "instruction": "把工具箱从仓库搬到中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "toolkit",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m04",
+      "split": "report",
+      "variant": "reference",
+      "instruction": "把A实验室的蓝色箱子拿到B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "lab_b"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "m04",
+      "split": "report",
+      "variant": "delete_2",
+      "instruction": "把A实验室的蓝色箱子拿到B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "lab_b"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'lab_b']"
+        ]
+      }
+    },
+    {
+      "id": "m04",
+      "split": "report",
+      "variant": "destination_2_central",
+      "instruction": "把A实验室的蓝色箱子拿到B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "lab_b"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'lab_b']"
+        ]
+      }
+    },
+    {
+      "id": "m04",
+      "split": "report",
+      "variant": "destination_2_storage",
+      "instruction": "把A实验室的蓝色箱子拿到B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "lab_b"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'lab_b']"
+        ]
+      }
+    },
+    {
+      "id": "m04",
+      "split": "report",
+      "variant": "destination_2_lab_a",
+      "instruction": "把A实验室的蓝色箱子拿到B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "lab_b"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'lab_b']"
+        ]
+      }
+    },
+    {
+      "id": "m04",
+      "split": "report",
+      "variant": "destination_2_meeting",
+      "instruction": "把A实验室的蓝色箱子拿到B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "lab_b"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'lab_b']"
+        ]
+      }
+    },
+    {
+      "id": "m04",
+      "split": "report",
+      "variant": "delete_3",
+      "instruction": "把A实验室的蓝色箱子拿到B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "lab_b"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'lab_b']"
+        ]
+      }
+    },
+    {
+      "id": "m06",
+      "split": "report",
+      "variant": "reference",
+      "instruction": "把中央台的文件夹送到会议室，然后回B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "meeting"
+          ]
+        },
+        {
+          "robot_at": "lab_b"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "m06",
+      "split": "report",
+      "variant": "delete_2",
+      "instruction": "把中央台的文件夹送到会议室，然后回B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "meeting"
+          ]
+        },
+        {
+          "robot_at": "lab_b"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "m06",
+      "split": "report",
+      "variant": "destination_2_central",
+      "instruction": "把中央台的文件夹送到会议室，然后回B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "meeting"
+          ]
+        },
+        {
+          "robot_at": "lab_b"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "m06",
+      "split": "report",
+      "variant": "destination_2_storage",
+      "instruction": "把中央台的文件夹送到会议室，然后回B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "meeting"
+          ]
+        },
+        {
+          "robot_at": "lab_b"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "m06",
+      "split": "report",
+      "variant": "destination_2_lab_a",
+      "instruction": "把中央台的文件夹送到会议室，然后回B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "meeting"
+          ]
+        },
+        {
+          "robot_at": "lab_b"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "m06",
+      "split": "report",
+      "variant": "destination_2_lab_b",
+      "instruction": "把中央台的文件夹送到会议室，然后回B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "meeting"
+          ]
+        },
+        {
+          "robot_at": "lab_b"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "m06",
+      "split": "report",
+      "variant": "delete_3",
+      "instruction": "把中央台的文件夹送到会议室，然后回B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "meeting"
+          ]
+        },
+        {
+          "robot_at": "lab_b"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['folder', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "m06",
+      "split": "report",
+      "variant": "delete_4",
+      "instruction": "把中央台的文件夹送到会议室，然后回B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "meeting"
+          ]
+        },
+        {
+          "robot_at": "lab_b"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=lab_b"
+        ]
+      }
+    },
+    {
+      "id": "m06",
+      "split": "report",
+      "variant": "destination_4_central",
+      "instruction": "把中央台的文件夹送到会议室，然后回B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "meeting"
+          ]
+        },
+        {
+          "robot_at": "lab_b"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=lab_b"
+        ]
+      }
+    },
+    {
+      "id": "m06",
+      "split": "report",
+      "variant": "destination_4_storage",
+      "instruction": "把中央台的文件夹送到会议室，然后回B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "meeting"
+          ]
+        },
+        {
+          "robot_at": "lab_b"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=lab_b"
+        ]
+      }
+    },
+    {
+      "id": "m06",
+      "split": "report",
+      "variant": "destination_4_lab_a",
+      "instruction": "把中央台的文件夹送到会议室，然后回B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "meeting"
+          ]
+        },
+        {
+          "robot_at": "lab_b"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=lab_b"
+        ]
+      }
+    },
+    {
+      "id": "m06",
+      "split": "report",
+      "variant": "destination_4_meeting",
+      "instruction": "把中央台的文件夹送到会议室，然后回B实验室",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "meeting"
+          ]
+        },
+        {
+          "robot_at": "lab_b"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=lab_b"
+        ]
+      }
+    },
+    {
+      "id": "m08",
+      "split": "report",
+      "variant": "reference",
+      "instruction": "把文件夹送到仓库，再把仓库的红色箱子拿回中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "storage"
+          ]
+        },
+        {
+          "object_at": [
+            "red_box",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "m08",
+      "split": "report",
+      "variant": "delete_4",
+      "instruction": "把文件夹送到仓库，再把仓库的红色箱子拿回中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "storage"
+          ]
+        },
+        {
+          "object_at": [
+            "red_box",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m08",
+      "split": "report",
+      "variant": "destination_4_storage",
+      "instruction": "把文件夹送到仓库，再把仓库的红色箱子拿回中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "storage"
+          ]
+        },
+        {
+          "object_at": [
+            "red_box",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m08",
+      "split": "report",
+      "variant": "destination_4_lab_a",
+      "instruction": "把文件夹送到仓库，再把仓库的红色箱子拿回中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "storage"
+          ]
+        },
+        {
+          "object_at": [
+            "red_box",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m08",
+      "split": "report",
+      "variant": "destination_4_lab_b",
+      "instruction": "把文件夹送到仓库，再把仓库的红色箱子拿回中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "storage"
+          ]
+        },
+        {
+          "object_at": [
+            "red_box",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m08",
+      "split": "report",
+      "variant": "destination_4_meeting",
+      "instruction": "把文件夹送到仓库，再把仓库的红色箱子拿回中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "storage"
+          ]
+        },
+        {
+          "object_at": [
+            "red_box",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m08",
+      "split": "report",
+      "variant": "delete_5",
+      "instruction": "把文件夹送到仓库，再把仓库的红色箱子拿回中央台",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "folder"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "folder",
+            "storage"
+          ]
+        },
+        {
+          "object_at": [
+            "red_box",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "m10",
+      "split": "report",
+      "variant": "reference",
+      "instruction": "把蓝色箱子从A实验室送到会议室，完成后通知我",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "蓝色箱子已经送到会议室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "meeting"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "m10",
+      "split": "report",
+      "variant": "delete_2",
+      "instruction": "把蓝色箱子从A实验室送到会议室，完成后通知我",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "蓝色箱子已经送到会议室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "meeting"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "m10",
+      "split": "report",
+      "variant": "destination_2_central",
+      "instruction": "把蓝色箱子从A实验室送到会议室，完成后通知我",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "蓝色箱子已经送到会议室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "meeting"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "m10",
+      "split": "report",
+      "variant": "destination_2_storage",
+      "instruction": "把蓝色箱子从A实验室送到会议室，完成后通知我",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "蓝色箱子已经送到会议室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "meeting"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "m10",
+      "split": "report",
+      "variant": "destination_2_lab_a",
+      "instruction": "把蓝色箱子从A实验室送到会议室，完成后通知我",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "蓝色箱子已经送到会议室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "meeting"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "m10",
+      "split": "report",
+      "variant": "destination_2_lab_b",
+      "instruction": "把蓝色箱子从A实验室送到会议室，完成后通知我",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "蓝色箱子已经送到会议室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "meeting"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "m10",
+      "split": "report",
+      "variant": "delete_3",
+      "instruction": "把蓝色箱子从A实验室送到会议室，完成后通知我",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "蓝色箱子已经送到会议室了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "meeting"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['blue_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "m10",
+      "split": "report",
+      "variant": "delete_4",
+      "instruction": "把蓝色箱子从A实验室送到会议室，完成后通知我",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "blue_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "blue_box",
+            "meeting"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "told_user=True"
+        ]
+      }
+    },
+    {
+      "id": "m12",
+      "split": "report",
+      "variant": "reference",
+      "instruction": "把红色箱子和工具箱都从仓库搬到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "toolkit",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "m12",
+      "split": "report",
+      "variant": "delete_2",
+      "instruction": "把红色箱子和工具箱都从仓库搬到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "toolkit",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m12",
+      "split": "report",
+      "variant": "destination_2_central",
+      "instruction": "把红色箱子和工具箱都从仓库搬到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "toolkit",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m12",
+      "split": "report",
+      "variant": "destination_2_storage",
+      "instruction": "把红色箱子和工具箱都从仓库搬到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "toolkit",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m12",
+      "split": "report",
+      "variant": "destination_2_lab_b",
+      "instruction": "把红色箱子和工具箱都从仓库搬到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "toolkit",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m12",
+      "split": "report",
+      "variant": "destination_2_meeting",
+      "instruction": "把红色箱子和工具箱都从仓库搬到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "toolkit",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m12",
+      "split": "report",
+      "variant": "delete_6",
+      "instruction": "把红色箱子和工具箱都从仓库搬到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "toolkit",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m12",
+      "split": "report",
+      "variant": "destination_6_central",
+      "instruction": "把红色箱子和工具箱都从仓库搬到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "toolkit",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m12",
+      "split": "report",
+      "variant": "destination_6_storage",
+      "instruction": "把红色箱子和工具箱都从仓库搬到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "toolkit",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m12",
+      "split": "report",
+      "variant": "destination_6_lab_b",
+      "instruction": "把红色箱子和工具箱都从仓库搬到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "toolkit",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m12",
+      "split": "report",
+      "variant": "destination_6_meeting",
+      "instruction": "把红色箱子和工具箱都从仓库搬到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "toolkit",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "m12",
+      "split": "report",
+      "variant": "delete_7",
+      "instruction": "把红色箱子和工具箱都从仓库搬到A实验室",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "lab_a"
+          ]
+        },
+        {
+          "object_at": [
+            "toolkit",
+            "lab_a"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'lab_a']"
+        ]
+      }
+    },
+    {
+      "id": "c02",
+      "split": "report",
+      "variant": "reference",
+      "instruction": "仓库里那个很沉的工具箱，麻烦搬到我这儿来",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "toolkit",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "c02",
+      "split": "report",
+      "variant": "delete_2",
+      "instruction": "仓库里那个很沉的工具箱，麻烦搬到我这儿来",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "toolkit",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c02",
+      "split": "report",
+      "variant": "destination_2_storage",
+      "instruction": "仓库里那个很沉的工具箱，麻烦搬到我这儿来",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "toolkit",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c02",
+      "split": "report",
+      "variant": "destination_2_lab_a",
+      "instruction": "仓库里那个很沉的工具箱，麻烦搬到我这儿来",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "toolkit",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c02",
+      "split": "report",
+      "variant": "destination_2_lab_b",
+      "instruction": "仓库里那个很沉的工具箱，麻烦搬到我这儿来",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "toolkit",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c02",
+      "split": "report",
+      "variant": "destination_2_meeting",
+      "instruction": "仓库里那个很沉的工具箱，麻烦搬到我这儿来",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "toolkit",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c02",
+      "split": "report",
+      "variant": "delete_3",
+      "instruction": "仓库里那个很沉的工具箱，麻烦搬到我这儿来",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "toolkit"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "toolkit",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['toolkit', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c04",
+      "split": "report",
+      "variant": "reference",
+      "instruction": "把B实验室桌上的杯子拿到我这里，到了喊我一声",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "水杯已经拿到中央台了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "c04",
+      "split": "report",
+      "variant": "delete_1",
+      "instruction": "把B实验室桌上的杯子拿到我这里，到了喊我一声",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "水杯已经拿到中央台了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c04",
+      "split": "report",
+      "variant": "destination_1_storage",
+      "instruction": "把B实验室桌上的杯子拿到我这里，到了喊我一声",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "水杯已经拿到中央台了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c04",
+      "split": "report",
+      "variant": "destination_1_lab_a",
+      "instruction": "把B实验室桌上的杯子拿到我这里，到了喊我一声",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "水杯已经拿到中央台了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c04",
+      "split": "report",
+      "variant": "destination_1_lab_b",
+      "instruction": "把B实验室桌上的杯子拿到我这里，到了喊我一声",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "水杯已经拿到中央台了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c04",
+      "split": "report",
+      "variant": "destination_1_meeting",
+      "instruction": "把B实验室桌上的杯子拿到我这里，到了喊我一声",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "水杯已经拿到中央台了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c04",
+      "split": "report",
+      "variant": "delete_2",
+      "instruction": "把B实验室桌上的杯子拿到我这里，到了喊我一声",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "speak",
+          "args": {
+            "text": "水杯已经拿到中央台了"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['cup', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c04",
+      "split": "report",
+      "variant": "delete_3",
+      "instruction": "把B实验室桌上的杯子拿到我这里，到了喊我一声",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "pick",
+          "args": {
+            "object": "cup"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "cup",
+            "central"
+          ]
+        },
+        {
+          "told_user": true
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "told_user=True"
+        ]
+      }
+    },
+    {
+      "id": "c06",
+      "split": "report",
+      "variant": "reference",
+      "instruction": "你去趟会议室，把笔记本电脑取回来给我",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "c06",
+      "split": "report",
+      "variant": "delete_2",
+      "instruction": "你去趟会议室，把笔记本电脑取回来给我",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c06",
+      "split": "report",
+      "variant": "destination_2_storage",
+      "instruction": "你去趟会议室，把笔记本电脑取回来给我",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c06",
+      "split": "report",
+      "variant": "destination_2_lab_a",
+      "instruction": "你去趟会议室，把笔记本电脑取回来给我",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c06",
+      "split": "report",
+      "variant": "destination_2_lab_b",
+      "instruction": "你去趟会议室，把笔记本电脑取回来给我",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c06",
+      "split": "report",
+      "variant": "destination_2_meeting",
+      "instruction": "你去趟会议室，把笔记本电脑取回来给我",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c06",
+      "split": "report",
+      "variant": "delete_3",
+      "instruction": "你去趟会议室，把笔记本电脑取回来给我",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "laptop"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "laptop",
+            "central"
+          ]
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['laptop', 'central']"
+        ]
+      }
+    },
+    {
+      "id": "c08",
+      "split": "report",
+      "variant": "reference",
+      "instruction": "溜达到仓库那边去",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "storage"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "c08",
+      "split": "report",
+      "variant": "destination_0_central",
+      "instruction": "溜达到仓库那边去",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "storage"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=storage"
+        ]
+      }
+    },
+    {
+      "id": "c08",
+      "split": "report",
+      "variant": "destination_0_lab_a",
+      "instruction": "溜达到仓库那边去",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "storage"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=storage"
+        ]
+      }
+    },
+    {
+      "id": "c08",
+      "split": "report",
+      "variant": "destination_0_lab_b",
+      "instruction": "溜达到仓库那边去",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "storage"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=storage"
+        ]
+      }
+    },
+    {
+      "id": "c08",
+      "split": "report",
+      "variant": "destination_0_meeting",
+      "instruction": "溜达到仓库那边去",
+      "robot": "box_b",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        }
+      ],
+      "goal": [
+        {
+          "robot_at": "storage"
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "robot_at=storage"
+        ]
+      }
+    },
+    {
+      "id": "c10",
+      "split": "report",
+      "variant": "reference",
+      "instruction": "红箱子挪到会议室，然后原地待命15秒",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "wait",
+          "args": {
+            "seconds": 15
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "meeting"
+          ]
+        },
+        {
+          "waited_min_s": 15
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": true,
+        "missing": []
+      }
+    },
+    {
+      "id": "c10",
+      "split": "report",
+      "variant": "delete_2",
+      "instruction": "红箱子挪到会议室，然后原地待命15秒",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "wait",
+          "args": {
+            "seconds": 15
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "meeting"
+          ]
+        },
+        {
+          "waited_min_s": 15
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "c10",
+      "split": "report",
+      "variant": "destination_2_central",
+      "instruction": "红箱子挪到会议室，然后原地待命15秒",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "central"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "wait",
+          "args": {
+            "seconds": 15
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "meeting"
+          ]
+        },
+        {
+          "waited_min_s": 15
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "c10",
+      "split": "report",
+      "variant": "destination_2_storage",
+      "instruction": "红箱子挪到会议室，然后原地待命15秒",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "wait",
+          "args": {
+            "seconds": 15
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "meeting"
+          ]
+        },
+        {
+          "waited_min_s": 15
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "c10",
+      "split": "report",
+      "variant": "destination_2_lab_a",
+      "instruction": "红箱子挪到会议室，然后原地待命15秒",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_a"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "wait",
+          "args": {
+            "seconds": 15
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "meeting"
+          ]
+        },
+        {
+          "waited_min_s": 15
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "c10",
+      "split": "report",
+      "variant": "destination_2_lab_b",
+      "instruction": "红箱子挪到会议室，然后原地待命15秒",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "lab_b"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "wait",
+          "args": {
+            "seconds": 15
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "meeting"
+          ]
+        },
+        {
+          "waited_min_s": 15
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "c10",
+      "split": "report",
+      "variant": "delete_3",
+      "instruction": "红箱子挪到会议室，然后原地待命15秒",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "wait",
+          "args": {
+            "seconds": 15
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "meeting"
+          ]
+        },
+        {
+          "waited_min_s": 15
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "object_at=['red_box', 'meeting']"
+        ]
+      }
+    },
+    {
+      "id": "c10",
+      "split": "report",
+      "variant": "delete_4",
+      "instruction": "红箱子挪到会议室，然后原地待命15秒",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "meeting"
+          ]
+        },
+        {
+          "waited_min_s": 15
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "waited_min_s=15"
+        ]
+      }
+    },
+    {
+      "id": "c10",
+      "split": "report",
+      "variant": "short_wait_4",
+      "instruction": "红箱子挪到会议室，然后原地待命15秒",
+      "robot": "box_a",
+      "steps": [
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "storage"
+          }
+        },
+        {
+          "skill": "pick",
+          "args": {
+            "object": "red_box"
+          }
+        },
+        {
+          "skill": "navigate_to",
+          "args": {
+            "location": "meeting"
+          }
+        },
+        {
+          "skill": "place",
+          "args": {}
+        },
+        {
+          "skill": "wait",
+          "args": {
+            "seconds": 0
+          }
+        }
+      ],
+      "goal": [
+        {
+          "object_at": [
+            "red_box",
+            "meeting"
+          ]
+        },
+        {
+          "waited_min_s": 15
+        }
+      ],
+      "baseline_rejected": false,
+      "verification": {
+        "ok": false,
+        "missing": [
+          "waited_min_s=15"
+        ]
+      }
+    }
+  ]
+}

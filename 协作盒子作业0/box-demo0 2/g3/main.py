@@ -27,6 +27,7 @@ def main():
     parser.add_argument("--time-scale", type=float, default=0.0)
     parser.add_argument("--timeout", type=float, default=30.0, help="stub 演示等待上限（秒）")
     parser.add_argument("--out", type=Path, help="可选的消息记录 JSON 文件路径")
+    parser.add_argument("--verify-result", action="store_true", help="R5：执行后核对子任务物体送达目标")
     args = parser.parse_args()
     if args.timeout <= 0 or args.time_scale < 0:
         parser.error("timeout 必须为正数，time-scale 不能为负数")
@@ -42,7 +43,8 @@ def main():
         transport = _import_value(args.transport)(args.robot)
     scene = C.load_scene()
     box = Box(args.robot, World(scene), planner, transport, default_bid,
-              [C.ROOT / "skills"], args.peers or [args.robot], time_scale=args.time_scale)
+              [C.ROOT / "skills"], args.peers or [args.robot], time_scale=args.time_scale,
+              verify_result=args.verify_result)
     try:
         box.start()
         if central is None:

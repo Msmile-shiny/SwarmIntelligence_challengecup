@@ -1,5 +1,9 @@
 # 第三组复现部分验证记录
 
+## 最新扩充后的回归验证
+
+新增 sm_h01–sm_h10 并加入 R5 后，运行 `python -m pytest tests/test_g3_skills.py tests/test_g3_box.py g3/test_r5.py -q -p no:cacheprovider`，179/179 通过，本次耗时 137.57 秒。`python -m box.check_data` 检查全部 50 条指令通过。下文 130/130 为扩充前的历史验证，不应与本次样本规模混用。
+
 结论：技能与盒子测试合计 130/130 通过；两个独立单盒子替身演示成功。尚未验证两机完整协作，尚未进行 R5 研究。
 
 数据位置：本目录的 `stub_box_a.json`、`stub_box_b.json` 为消息记录。复现命令见下文及 `g3/README.md`。

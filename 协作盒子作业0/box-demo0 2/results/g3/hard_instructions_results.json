@@ -1,0 +1,227 @@
+{
+  "author": "Shuxiao Ma",
+  "baseline": "box.baselines:keyword_plan",
+  "best_model_status": "pending group 1 alignment",
+  "records": [
+    {
+      "id": "sm_h01",
+      "split": "tune",
+      "instruction": "????????????????????????????????????????",
+      "baseline_success": false,
+      "baseline_plan": {
+        "feasible": false,
+        "steps": [],
+        "reason": "没有匹配到已知的物体、地点或动作"
+      },
+      "score": {
+        "id": "sm_h01",
+        "category": "multi",
+        "feasible": true,
+        "format_ok": true,
+        "format_errors": [],
+        "predicted_feasible": false,
+        "success": false
+      },
+      "best_model_success": null,
+      "human_review": "pending"
+    },
+    {
+      "id": "sm_h02",
+      "split": "report",
+      "instruction": "???????B????????????????????",
+      "baseline_success": false,
+      "baseline_plan": {
+        "feasible": false,
+        "steps": [],
+        "reason": "没有匹配到已知的物体、地点或动作"
+      },
+      "score": {
+        "id": "sm_h02",
+        "category": "multi",
+        "feasible": true,
+        "format_ok": true,
+        "format_errors": [],
+        "predicted_feasible": false,
+        "success": false
+      },
+      "best_model_success": null,
+      "human_review": "pending"
+    },
+    {
+      "id": "sm_h03",
+      "split": "tune",
+      "instruction": "?????????????????????????B????",
+      "baseline_success": false,
+      "baseline_plan": {
+        "feasible": false,
+        "steps": [],
+        "reason": "没有匹配到已知的物体、地点或动作"
+      },
+      "score": {
+        "id": "sm_h03",
+        "category": "multi",
+        "feasible": true,
+        "format_ok": true,
+        "format_errors": [],
+        "predicted_feasible": false,
+        "success": false
+      },
+      "best_model_success": null,
+      "human_review": "pending"
+    },
+    {
+      "id": "sm_h04",
+      "split": "report",
+      "instruction": "??????????????????????????????B????",
+      "baseline_success": false,
+      "baseline_plan": {
+        "feasible": false,
+        "steps": [],
+        "reason": "没有匹配到已知的物体、地点或动作"
+      },
+      "score": {
+        "id": "sm_h04",
+        "category": "multi",
+        "feasible": true,
+        "format_ok": true,
+        "format_errors": [],
+        "predicted_feasible": false,
+        "success": false
+      },
+      "best_model_success": null,
+      "human_review": "pending"
+    },
+    {
+      "id": "sm_h05",
+      "split": "tune",
+      "instruction": "????????????????A????????????",
+      "baseline_success": false,
+      "baseline_plan": {
+        "feasible": false,
+        "steps": [],
+        "reason": "没有匹配到已知的物体、地点或动作"
+      },
+      "score": {
+        "id": "sm_h05",
+        "category": "colloquial",
+        "feasible": true,
+        "format_ok": true,
+        "format_errors": [],
+        "predicted_feasible": false,
+        "success": false
+      },
+      "best_model_success": null,
+      "human_review": "pending"
+    },
+    {
+      "id": "sm_h06",
+      "split": "report",
+      "instruction": "???????A????????????????????????",
+      "baseline_success": false,
+      "baseline_plan": {
+        "feasible": false,
+        "steps": [],
+        "reason": "没有匹配到已知的物体、地点或动作"
+      },
+      "score": {
+        "id": "sm_h06",
+        "category": "multi",
+        "feasible": true,
+        "format_ok": true,
+        "format_errors": [],
+        "predicted_feasible": false,
+        "success": false
+      },
+      "best_model_success": null,
+      "human_review": "pending"
+    },
+    {
+      "id": "sm_h07",
+      "split": "tune",
+      "instruction": "?????????????????????????????B????",
+      "baseline_success": false,
+      "baseline_plan": {
+        "feasible": false,
+        "steps": [],
+        "reason": "没有匹配到已知的物体、地点或动作"
+      },
+      "score": {
+        "id": "sm_h07",
+        "category": "multi",
+        "feasible": true,
+        "format_ok": true,
+        "format_errors": [],
+        "predicted_feasible": false,
+        "success": false
+      },
+      "best_model_success": null,
+      "human_review": "pending"
+    },
+    {
+      "id": "sm_h08",
+      "split": "report",
+      "instruction": "????????????????????????B?????????????B????",
+      "baseline_success": false,
+      "baseline_plan": {
+        "feasible": false,
+        "steps": [],
+        "reason": "没有匹配到已知的物体、地点或动作"
+      },
+      "score": {
+        "id": "sm_h08",
+        "category": "multi",
+        "feasible": true,
+        "format_ok": true,
+        "format_errors": [],
+        "predicted_feasible": false,
+        "success": false
+      },
+      "best_model_success": null,
+      "human_review": "pending"
+    },
+    {
+      "id": "sm_h09",
+      "split": "tune",
+      "instruction": "?????????????????????????????????????????",
+      "baseline_success": true,
+      "baseline_plan": {
+        "feasible": false,
+        "steps": [],
+        "reason": "没有匹配到已知的物体、地点或动作"
+      },
+      "score": {
+        "id": "sm_h09",
+        "category": "infeasible",
+        "feasible": false,
+        "format_ok": true,
+        "format_errors": [],
+        "success": true,
+        "predicted_feasible": false
+      },
+      "best_model_success": null,
+      "human_review": "pending"
+    },
+    {
+      "id": "sm_h10",
+      "split": "report",
+      "instruction": "?????B??????????????????",
+      "baseline_success": true,
+      "baseline_plan": {
+        "feasible": false,
+        "steps": [],
+        "reason": "没有匹配到已知的物体、地点或动作"
+      },
+      "score": {
+        "id": "sm_h10",
+        "category": "infeasible",
+        "feasible": false,
+        "format_ok": true,
+        "format_errors": [],
+        "success": true,
+        "predicted_feasible": false
+      },
+      "best_model_success": null,
+      "human_review": "pending"
+    }
+  ]
+}

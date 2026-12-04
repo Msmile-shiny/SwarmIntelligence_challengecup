@@ -9,11 +9,13 @@ from box.world import initial_robot_state, pick_winner, report_state, sync_world
 from g3.executor import call_skill
 from g3.loader import SkillLoader
 from g3.validator import validate_plan
+from g3.verifier import verify_delivery
 
 
 class Box:
     def __init__(self, robot_id, world, planner, transport, bidder, skills_dirs,
-                 peers, heartbeat_s=0.5, bid_timeout_s=1.0, time_scale=0.0):
+                 peers, heartbeat_s=0.5, bid_timeout_s=1.0, time_scale=0.0,
+                 verify_result=False):
         self.robot_id, self.world = robot_id, world
         self.planner, self.transport, self.bidder = planner, transport, bidder
         self.skills_dirs = skills_dirs
@@ -25,6 +27,7 @@ class Box:
         self.auctions, self.early_bids, self.pending = {}, {}, {}
         self.robot_state = initial_robot_state(world.state(), robot_id)
         self.threads = []
+        self.verify_result = verify_result
 
     def _send(self, kind, task_id, payload, to="*"):
         self.transport.send(C.make_message(kind, self.robot_id, to, task_id, payload))
@@ -117,6 +120,10 @@ class Box:
                         touched.add(held)
                     if self.stopped.wait(result["duration_s"] * self.time_scale):
                         return
+        if code is None and self.verify_result:
+            verification = verify_delivery(self.world, payload["subtask"]["spec"])
+            if not verification["ok"]:
+                code, detail = "E_GOAL_MISMATCH", "; ".join(verification["missing"])
         for obj in touched:
             self.pending[obj] = tid
         self._send("RESULT", tid, {"ok": code is None, "error_code": code, "detail": detail,
